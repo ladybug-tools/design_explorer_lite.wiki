@@ -8,7 +8,7 @@ You can try out a few different sample studies by pasting links to the following
 - Parametric THERM Model: https://drive.google.com/drive/folders/1O5myP9lUWT3fS-_cSvvMYi2PlBL5sLkS
 - Test Box Energy Model: https://drive.google.com/drive/folders/0Bz2PwDvkjovJWFNVa2RvU1dlMG8
 
-# File Prepearation
+# File Preparation
 
 If you are not familiar with the structure of Design Explorer Data, you should check out the [File Preparation Section of the Full Design Explorer](https://github.com/tt-acm/DesignExplorer/wiki/File-Preparation). There you will find information about how to structure CSVs for use on Design Explorer Lite.
 
