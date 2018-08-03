@@ -34,4 +34,4 @@ Once satisfied with the result, you can hit the "Save" button to download the se
 
 ![Settings Save Button](https://github.com/ladybug-tools/design_explorer_lite/raw/master/resources/images/usage/save_button.png)
 
-[See here for a full list of json properties that can be edited to give you custom visualizations in Design Explorer Lite.]()
+[See here for a full list of json properties that can be edited to give you custom visualizations in Design Explorer Lite.](https://github.com/ladybug-tools/design_explorer_lite/wiki/settings_lite.json-Properties)
