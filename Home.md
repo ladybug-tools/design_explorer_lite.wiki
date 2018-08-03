@@ -24,10 +24,14 @@ Lastly, [Mingbo Peng's Tutorials](http://www.mpendesign.com/tutorial/how-to-use-
 While any existing Design Explorer Study can be viewed with Design Explorer Lite, the real magic happens when you customize the Design Explorer Lite content to display your own mix of images, charts and metrics.
 
 To build your own Design Explorer Lite settings, just hit the "Settings" button in the upper right corner of the screen.
-![Get Data Button](https://github.com/ladybug-tools/design_explorer_lite/raw/master/resources/images/usage/get_data.png)
+![Settings Button](https://github.com/ladybug-tools/design_explorer_lite/raw/master/resources/images/usage/settings.png)
 
 There, you will be able to build up a settings_lite.json file by selecting the visualizations that you would like to create and adding the parameters and variables of your study to these visualizations.
 
+![Settings Menu](https://github.com/ladybug-tools/design_explorer_lite/raw/master/resources/images/usage/settings_menu.png)
+
 Once satisfied with the result, you can hit the "Save" button to download the settings_lite.json file.  If you put this file in the same google drive folder as your data, the next time that you load up the data, you will see your custom visualizations formatted with the options you have chosen.
+
+![Settings Save Button](https://github.com/ladybug-tools/design_explorer_lite/raw/master/resources/images/usage/save_button.png)
 
 [See here for a full list of json properties that can be edited to give you custom visualizations in Design Explorer Lite.]()
