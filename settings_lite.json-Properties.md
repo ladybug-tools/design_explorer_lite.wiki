@@ -1,0 +1,1 @@
+Here, you will find descriptions of all of the properties of visualizations that can be assigned in the settings_lite.json object.
